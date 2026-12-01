@@ -1,0 +1,15 @@
+D:\УНИВЕР\3 курс\разработка приложений\LR1_Project\RaceLog\RaceLog\bin\Debug\net10.0-windows\RaceLog.exe
+D:\УНИВЕР\3 курс\разработка приложений\LR1_Project\RaceLog\RaceLog\bin\Debug\net10.0-windows\RaceLog.deps.json
+D:\УНИВЕР\3 курс\разработка приложений\LR1_Project\RaceLog\RaceLog\bin\Debug\net10.0-windows\RaceLog.runtimeconfig.json
+D:\УНИВЕР\3 курс\разработка приложений\LR1_Project\RaceLog\RaceLog\bin\Debug\net10.0-windows\RaceLog.dll
+D:\УНИВЕР\3 курс\разработка приложений\LR1_Project\RaceLog\RaceLog\bin\Debug\net10.0-windows\RaceLog.pdb
+D:\УНИВЕР\3 курс\разработка приложений\LR1_Project\RaceLog\RaceLog\obj\Debug\net10.0-windows\RaceLog.GeneratedMSBuildEditorConfig.editorconfig
+D:\УНИВЕР\3 курс\разработка приложений\LR1_Project\RaceLog\RaceLog\obj\Debug\net10.0-windows\RaceLog.AssemblyInfoInputs.cache
+D:\УНИВЕР\3 курс\разработка приложений\LR1_Project\RaceLog\RaceLog\obj\Debug\net10.0-windows\RaceLog.AssemblyInfo.cs
+D:\УНИВЕР\3 курс\разработка приложений\LR1_Project\RaceLog\RaceLog\obj\Debug\net10.0-windows\RaceLog.csproj.CoreCompileInputs.cache
+D:\УНИВЕР\3 курс\разработка приложений\LR1_Project\RaceLog\RaceLog\obj\Debug\net10.0-windows\RaceLog.dll
+D:\УНИВЕР\3 курс\разработка приложений\LR1_Project\RaceLog\RaceLog\obj\Debug\net10.0-windows\refint\RaceLog.dll
+D:\УНИВЕР\3 курс\разработка приложений\LR1_Project\RaceLog\RaceLog\obj\Debug\net10.0-windows\RaceLog.pdb
+D:\УНИВЕР\3 курс\разработка приложений\LR1_Project\RaceLog\RaceLog\obj\Debug\net10.0-windows\RaceLog.genruntimeconfig.cache
+D:\УНИВЕР\3 курс\разработка приложений\LR1_Project\RaceLog\RaceLog\obj\Debug\net10.0-windows\ref\RaceLog.dll
+D:\УНИВЕР\3 курс\разработка приложений\LR1_Project\RaceLog\RaceLog\obj\Debug\net10.0-windows\RaceLog.csproj.Up2Date
